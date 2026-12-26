@@ -23,5 +23,4 @@ MySQL basics, one topic per file. All files use a small `shop_db` database with 
 | `15_indexes.sql` | Single and multi-column indexes |
 | `16_stored_procedures.sql` | Stored procedures |
 | `17_triggers.sql` | Triggers |
-
-
+| `18_customer_report.sql` | Customer report using a view, joins, GROUP BY, IF and subqueries |
